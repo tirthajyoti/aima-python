@@ -1,6 +1,7 @@
-networkx==1.11
+networkx==3.7
 jupyter
 pandas
 matplotlib
-pillow
-Image
+Pillow
+numpy
+ipywidgets
